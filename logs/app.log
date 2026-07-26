@@ -1,0 +1,1013 @@
+[2025-11-10 13:23:15,409] INFO in app: Model and scaler loaded successfully.
+[2025-11-10 13:23:21,440] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:23:21,442] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpbac4kwjb\processed.wav
+[2025-11-10 13:23:26,823] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:23:31,429] INFO in app:           id       PPE  locPctJitter  ...  tqwt_entropy_shannon_dec_2  tqwt_energy_dec_3  tqwt_entropy_shannon_dec_3
+0  processed  0.006121           NaN  ...                   14.898477           0.015808                   12.739535
+
+[1 rows x 51 columns]
+[2025-11-10 13:23:31,602] INFO in app: Prediction successful. Score: 36.00%, Label: Medium Risk
+[2025-11-10 13:24:15,441] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:24:15,447] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpzlopxhuf\processed.wav
+[2025-11-10 13:24:15,810] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:24:28,548] INFO in app:           id       PPE  locPctJitter  ...  tqwt_entropy_shannon_dec_2  tqwt_energy_dec_3  tqwt_entropy_shannon_dec_3
+0  processed  0.005084           NaN  ...                   14.736933           0.022993                   12.659429
+
+[1 rows x 51 columns]
+[2025-11-10 13:24:28,784] INFO in app: Prediction successful. Score: 35.00%, Label: Medium Risk
+[2025-11-10 13:25:12,383] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:25:12,384] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmp_ettv0oy\processed.wav
+[2025-11-10 13:25:12,636] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:25:24,185] INFO in app:           id       PPE  locPctJitter  ...  tqwt_entropy_shannon_dec_2  tqwt_energy_dec_3  tqwt_entropy_shannon_dec_3
+0  processed  0.006121           NaN  ...                   14.898477           0.015808                   12.739535
+
+[1 rows x 51 columns]
+[2025-11-10 13:25:24,363] INFO in app: Prediction successful. Score: 36.00%, Label: Medium Risk
+[2025-11-10 13:26:30,232] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:26:30,232] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpymt4gkm0\processed.wav
+[2025-11-10 13:26:30,486] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:26:41,853] INFO in app:           id       PPE  locPctJitter  ...  tqwt_entropy_shannon_dec_2  tqwt_energy_dec_3  tqwt_entropy_shannon_dec_3
+0  processed  0.005084           NaN  ...                   14.736933           0.022993                   12.659429
+
+[1 rows x 51 columns]
+[2025-11-10 13:26:42,229] INFO in app: Prediction successful. Score: 35.00%, Label: Medium Risk
+[2025-11-10 13:28:07,967] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:28:07,968] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpislbjykt\processed.wav
+[2025-11-10 13:28:08,228] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:28:22,609] INFO in app:           id       PPE  locPctJitter  ...  tqwt_entropy_shannon_dec_2  tqwt_energy_dec_3  tqwt_entropy_shannon_dec_3
+0  processed  0.006121           NaN  ...                   14.898477           0.015808                   12.739535
+
+[1 rows x 51 columns]
+[2025-11-10 13:28:22,927] INFO in app: Prediction successful. Score: 36.00%, Label: Medium Risk
+[2025-11-10 13:29:39,296] INFO in app: Model and scaler loaded successfully.
+[2025-11-10 13:30:02,827] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:30:02,828] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmp22_ln32v\processed.wav
+[2025-11-10 13:30:07,213] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:30:12,370] INFO in app: Prediction successful. Score: 36.00%, Label: Medium Risk
+[2025-11-10 13:30:40,532] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:30:40,535] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmps79sc22s\processed.wav
+[2025-11-10 13:30:40,649] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:30:47,084] INFO in app: Prediction successful. Score: 35.00%, Label: Medium Risk
+[2025-11-10 13:31:06,186] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:31:06,186] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpnkympg6x\processed.wav
+[2025-11-10 13:31:06,329] WARNING in app: Praat jitter/shimmer extraction failed: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:31:11,949] INFO in app: Prediction successful. Score: 35.00%, Label: Medium Risk
+[2025-11-10 13:35:43,140] INFO in app: Model and scaler loaded successfully.
+[2025-11-10 13:35:57,058] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:35:57,058] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpwtf5nfz8\processed.wav
+[2025-11-10 13:36:01,917] ERROR in app: Feature extraction failed: 'AudioFeatureExtractor' object has no attribute '_extract_jitter_shimmer'
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 112, in extract_features
+    features.update(self._extract_jitter_shimmer(temp_wav_path, y, sr))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AudioFeatureExtractor' object has no attribute '_extract_jitter_shimmer'. Did you mean: 'extract_jitter_shimmer'?
+[2025-11-10 13:38:41,974] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:38:41,975] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmp_u8e9nh3\processed.wav
+[2025-11-10 13:38:42,189] ERROR in app: Feature extraction failed: 'AudioFeatureExtractor' object has no attribute '_extract_jitter_shimmer'
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 112, in extract_features
+    features.update(self._extract_harmonicity_features(temp_wav_path))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'AudioFeatureExtractor' object has no attribute '_extract_jitter_shimmer'. Did you mean: 'extract_jitter_shimmer'?
+[2025-11-10 13:38:52,157] INFO in app: Model and scaler loaded successfully.
+[2025-11-10 13:38:56,436] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:38:56,436] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmprmmksho_\processed.wav
+[2025-11-10 13:39:00,563] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:39:04,835] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:39:11,058] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:39:11,059] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpf9c3_36v\processed.wav
+[2025-11-10 13:39:11,338] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:39:17,078] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:39:17,078] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpytwpa_qy\processed.wav
+[2025-11-10 13:39:17,911] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:39:18,947] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:39:22,706] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:39:31,738] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:39:31,739] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmp596fyeb_\processed.wav
+[2025-11-10 13:39:31,868] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:39:35,965] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:40:15,746] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:40:15,747] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmprtm34zem\processed.wav
+[2025-11-10 13:40:16,009] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:40:22,680] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:40:56,413] INFO in app: Model and scaler loaded successfully.
+[2025-11-10 13:41:07,158] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:41:07,159] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpjmw4gba1\processed.wav
+[2025-11-10 13:41:12,191] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:41:15,605] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:45:02,299] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-10 13:45:02,299] INFO in app: Preprocessing audio file: C:\Users\91845\AppData\Local\Temp\tmpt1jye8se\processed.wav
+[2025-11-10 13:45:02,511] WARNING in app: Praat error in jitter/shimmer: Command "Get jitter (local)" not available for given objects.. Using fallback.
+[2025-11-10 13:45:08,365] INFO in app: Prediction successful. Score: 34.00%, Label: Medium Risk
+[2025-11-10 13:55:17,889] CRITICAL in app: FATAL: Model or scaler file not found. Application cannot make predictions.
+[2025-11-11 16:05:52,050] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 16:07:43,310] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:08:01,356] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:08:18,501] ERROR in app: An unexpected error occurred in /predict: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- gender
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 453, in predict
+    X_test_scaled = svm_scaler.transform(df_features)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\preprocessing\_data.py", line 1045, in transform
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 608, in _validate_data
+    self._check_feature_names(X, reset=reset)
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 535, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names seen at fit time, yet now missing:
+- gender
+
+[2025-11-11 16:14:10,773] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 16:14:21,191] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:14:21,282] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:14:31,514] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:14:38,297] ERROR in app: An unexpected error occurred in /predict: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 458, in predict
+    X_test_scaled = svm_scaler.transform(df_features)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\preprocessing\_data.py", line 1045, in transform
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 608, in _validate_data
+    self._check_feature_names(X, reset=reset)
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 535, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+
+[2025-11-11 16:16:48,333] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:16:48,428] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:16:49,073] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:17:13,810] ERROR in app: An unexpected error occurred in /predict: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 458, in predict
+    X_test_scaled = svm_scaler.transform(df_features)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\preprocessing\_data.py", line 1045, in transform
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 608, in _validate_data
+    self._check_feature_names(X, reset=reset)
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 535, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+
+[2025-11-11 16:20:32,103] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:20:32,155] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:20:32,409] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:20:52,568] ERROR in app: An unexpected error occurred in /predict: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 458, in predict
+    X_test_scaled = svm_scaler.transform(df_features)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\preprocessing\_data.py", line 1045, in transform
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 608, in _validate_data
+    self._check_feature_names(X, reset=reset)
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 535, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+
+[2025-11-11 16:24:50,519] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:24:50,595] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:24:50,815] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:25:03,668] ERROR in app: An unexpected error occurred in /predict: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 458, in predict
+    # 1. Prepare data (scale for SVM)
+                    ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\_set_output.py", line 316, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\preprocessing\_data.py", line 1045, in transform
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 608, in _validate_data
+    self._check_feature_names(X, reset=reset)
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 535, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names must be in the same order as they were in fit.
+
+[2025-11-11 16:25:29,716] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 16:25:46,737] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:25:46,790] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:25:56,937] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:26:10,196] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:26:10,822] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 70.89%, Agreement: 3/3, Gender: male
+[2025-11-11 16:32:27,523] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:32:27,571] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:32:27,709] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:32:40,052] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:32:40,320] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 71.35%, Agreement: 3/3, Gender: male
+[2025-11-11 16:35:45,663] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:35:45,723] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:35:45,940] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:35:59,318] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:35:59,517] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 70.89%, Agreement: 3/3, Gender: male
+[2025-11-11 16:41:03,795] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:41:03,866] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:41:04,137] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:41:19,103] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:41:19,339] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 71.35%, Agreement: 3/3, Gender: male
+[2025-11-11 16:46:36,869] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:46:36,899] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:46:37,044] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:46:48,654] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:46:48,838] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 70.89%, Agreement: 3/3, Gender: male
+[2025-11-11 16:54:45,661] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 16:54:45,695] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:54:45,864] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:54:58,210] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:54:58,412] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 70.89%, Agreement: 3/3, Gender: male
+[2025-11-11 16:55:58,330] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 16:55:58,410] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 16:55:58,584] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 16:56:06,737] INFO in app: Getting individual predictions from each model...
+[2025-11-11 16:56:06,898] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 17:33:59,473] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 17:33:59,509] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:33:59,663] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:34:18,846] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:34:20,008] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 17:38:51,124] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 17:38:51,163] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:38:51,306] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:39:15,887] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:39:16,814] INFO in app: Prediction successful. Risk Label: Positive for Parkinson's Disease, Risk Score: 71.35%, Agreement: 3/3, Gender: male
+[2025-11-11 17:40:47,029] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 17:41:15,144] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 17:41:15,217] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:41:22,550] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:41:29,939] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:41:30,306] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.06%, Agreement: 3/3, Gender: female
+[2025-11-11 17:45:25,756] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 17:45:25,821] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:45:26,080] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:45:39,114] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:45:39,351] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 17:51:38,379] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 17:51:38,446] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:51:38,681] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:51:52,893] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:51:53,070] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.35%, Agreement: 3/3, Gender: male
+[2025-11-11 17:53:25,625] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 17:53:25,672] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 17:53:25,847] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 17:53:36,073] INFO in app: Getting individual predictions from each model...
+[2025-11-11 17:53:36,281] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 75.13%, Agreement: 3/3, Gender: male
+[2025-11-11 17:56:19,544] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 17:56:19,634] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp4kxsi6z0\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:00:14,438] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:00:14,500] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp3o_kygq7\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:00:30,590] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:00:54,653] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:00:54,658] INFO in app: Saved uploaded file as: C:\Users\91845\AppData\Local\Temp\tmpdxfl3b33\analysis.webm
+[2025-11-11 18:00:54,698] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmpdxfl3b33\analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:04:06,169] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:04:06,172] INFO in app: Saved uploaded file as: C:\Users\91845\AppData\Local\Temp\tmp1ca0pban\analysis.webm
+[2025-11-11 18:04:06,238] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp1ca0pban\analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:06:59,791] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:07:30,975] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:07:30,977] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762864650_analysis.webm
+[2025-11-11 18:07:31,025] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762864650_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:13:10,977] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:13:10,993] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762864990_analysis.webm
+[2025-11-11 18:13:11,152] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762864990_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:13:23,204] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:13:23,210] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865003_analysis.webm
+[2025-11-11 18:13:23,335] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865003_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:13:39,146] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:13:39,154] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865019_analysis.webm
+[2025-11-11 18:13:39,257] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865019_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:13:48,258] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:13:48,262] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865028_analysis.webm
+[2025-11-11 18:13:48,425] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865028_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:13:57,685] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:13:57,692] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865037_analysis.webm
+[2025-11-11 18:13:57,884] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865037_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:15:51,122] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:15:51,146] INFO in app: Saved uploaded file as: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865151_analysis.webm
+[2025-11-11 18:15:51,329] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\1762865151_analysis.webm: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:16:09,119] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:16:21,455] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 18:16:21,525] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 18:16:29,085] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 18:16:41,774] INFO in app: Getting individual predictions from each model...
+[2025-11-11 18:16:42,286] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 70.89%, Agreement: 3/3, Gender: male
+[2025-11-11 18:17:39,333] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 18:17:39,429] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp4g2hyuzh\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:17:44,771] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 18:17:44,813] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 18:17:45,071] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 18:18:10,524] INFO in app: Getting individual predictions from each model...
+[2025-11-11 18:18:11,269] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.35%, Agreement: 3/3, Gender: male
+[2025-11-11 18:21:34,471] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:21:34,540] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmpdk506zap\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:21:55,550] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:22:21,795] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 18:22:21,798] INFO in app: Saved uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 18:22:21,889] ERROR in app: Audio conversion failed for C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:22:21,891] INFO in app: Removed temporary WAV file: C:\Users\91845\AppData\Local\Temp\tmp1mfi9s2_.wav
+[2025-11-11 18:25:45,792] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:26:25,605] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 18:26:25,607] INFO in app: Saved uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 18:26:25,648] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 409, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:26:25,842] INFO in app: Removed temporary WAV file: C:\Users\91845\AppData\Local\Temp\tmpykyhuerc.wav
+[2025-11-11 18:46:57,922] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 18:47:26,890] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:47:26,894] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 18:47:26,989] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:47:27,008] INFO in app: Prediction request finished.
+[2025-11-11 18:58:22,727] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:58:22,733] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 18:58:22,823] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:58:22,835] INFO in app: Prediction request finished.
+[2025-11-11 18:58:25,745] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 18:58:25,750] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 18:58:25,880] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 18:58:25,897] INFO in app: Prediction request finished.
+[2025-11-11 19:05:14,425] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 19:05:14,431] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 19:05:14,562] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 19:05:14,577] INFO in app: Prediction request finished.
+[2025-11-11 19:05:44,795] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 19:06:14,104] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 19:06:14,107] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 19:06:14,177] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 19:06:14,194] INFO in app: Prediction request finished.
+[2025-11-11 20:55:31,041] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 20:55:31,044] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 20:55:31,081] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 20:55:31,086] INFO in app: Prediction request finished.
+[2025-11-11 20:56:23,738] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 20:56:23,741] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 20:56:23,770] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 20:56:23,773] INFO in app: Prediction request finished.
+[2025-11-11 21:00:19,612] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:00:19,615] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 21:00:19,665] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:00:19,671] INFO in app: Prediction request finished.
+[2025-11-11 21:00:24,384] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:00:24,386] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 21:00:24,433] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    audio = pydub.AudioSegment.from_file(input_source)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:00:24,436] INFO in app: Prediction request finished.
+[2025-11-11 21:00:42,329] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:00:42,337] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 21:00:42,430] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    return True
+            ^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:00:42,533] INFO in app: Prediction request finished.
+[2025-11-11 21:01:11,285] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:01:11,288] INFO in app: Saved original uploaded file to: C:\Users\91845\Desktop\hackshpere\flask-app\static\uploads\analysis.wav
+[2025-11-11 21:01:11,341] ERROR in app: Audio conversion failed: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 416, in convert_to_wav
+    extractor = AudioFeatureExtractor()
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:01:11,408] INFO in app: Prediction request finished.
+[2025-11-11 21:01:27,388] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:01:32,159] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:01:32,203] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:01:43,943] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:01:54,604] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:01:55,043] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 21:03:54,900] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:03:54,937] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmpokmuprml\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:04:00,647] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:04:00,676] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:04:00,798] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:04:06,269] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:04:06,396] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 21:05:26,172] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:05:26,228] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:05:26,448] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:05:34,851] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:05:35,049] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.06%, Agreement: 3/3, Gender: female
+[2025-11-11 21:08:38,780] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:08:45,257] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:08:48,140] ERROR in app: An unexpected error occurred in /predict: [Errno 2] No such file or directory: 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp71q8_et0\\processed.wav'
+Traceback (most recent call last):
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 176, in load
+    y, sr_native = __soundfile_load(path, offset, duration, dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 209, in __soundfile_load
+    context = sf.SoundFile(path)
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\soundfile.py", line 658, in __init__
+    self._file = self._open(file, mode_int, closefd)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\soundfile.py", line 1216, in _open
+    raise LibsndfileError(err, prefix="Error opening {0!r}: ".format(self.name))
+soundfile.LibsndfileError: Error opening 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp71q8_et0\\processed.wav': System error.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 448, in predict
+    df_features = extractor.extract_all_features(wav_path, class_label=gender_numeric)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 360, in extract_all_features
+    temp_file, y, sr = self._preprocess_audio(file_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 109, in _preprocess_audio
+    y, sr = librosa.load(file_path, sr=16000, mono=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 184, in load
+    y, sr_native = __audioread_load(path, offset, duration, dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\util\decorators.py", line 63, in __wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 240, in __audioread_load
+    reader = audioread.audio_open(path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\audioread\__init__.py", line 127, in audio_open
+    return BackendClass(path)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\audioread\rawread.py", line 59, in __init__
+    self._fh = open(filename, 'rb')
+               ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp71q8_et0\\processed.wav'
+[2025-11-11 21:10:51,866] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:10:51,872] ERROR in app: An unexpected error occurred in /predict: [Errno 2] No such file or directory: 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp5a1bfn06\\processed.wav'
+Traceback (most recent call last):
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 176, in load
+    y, sr_native = __soundfile_load(path, offset, duration, dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 209, in __soundfile_load
+    context = sf.SoundFile(path)
+              ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\soundfile.py", line 658, in __init__
+    self._file = self._open(file, mode_int, closefd)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\soundfile.py", line 1216, in _open
+    raise LibsndfileError(err, prefix="Error opening {0!r}: ".format(self.name))
+soundfile.LibsndfileError: Error opening 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp5a1bfn06\\processed.wav': System error.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 448, in predict
+    df_features = extractor.extract_all_features(wav_path, class_label=gender_numeric)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 360, in extract_all_features
+    temp_file, y, sr = self._preprocess_audio(file_path)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 109, in _preprocess_audio
+    y, sr = librosa.load(file_path, sr=16000, mono=True)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 184, in load
+    y, sr_native = __audioread_load(path, offset, duration, dtype)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\util\decorators.py", line 63, in __wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\core\audio.py", line 240, in __audioread_load
+    reader = audioread.audio_open(path)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\audioread\__init__.py", line 127, in audio_open
+    return BackendClass(path)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\audioread\rawread.py", line 59, in __init__
+    self._fh = open(filename, 'rb')
+               ^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\91845\\AppData\\Local\\Temp\\tmp5a1bfn06\\processed.wav'
+[2025-11-11 21:11:10,913] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:11:13,543] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:11:13,643] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:11:18,810] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:11:25,326] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:11:25,737] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 21:13:33,580] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:13:35,489] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmpcmwnko_6\analysis.wav: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:14:27,589] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:14:27,645] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:14:27,901] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:14:35,363] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:14:35,605] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 73.79%, Agreement: 3/3, Gender: female
+[2025-11-11 21:14:52,241] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 21:14:52,368] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:14:52,816] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:15:02,259] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:15:02,453] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 73.28%, Agreement: 3/3, Gender: male
+[2025-11-11 21:15:26,461] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 21:15:26,502] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:15:26,643] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:15:32,185] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:15:32,368] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 73.28%, Agreement: 3/3, Gender: male
+[2025-11-11 21:16:01,667] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:16:01,705] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:16:01,913] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:16:13,257] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:16:13,477] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.52%, Agreement: 3/3, Gender: female
+[2025-11-11 21:16:20,914] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:16:20,966] INFO in app: Successfully converted analysis.wav to WAV.
+[2025-11-11 21:16:21,174] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:16:32,323] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:16:32,521] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 71.06%, Agreement: 3/3, Gender: female
+[2025-11-11 21:23:22,833] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:23:33,041] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:23:33,046] INFO in app: Received and saved file: blob
+[2025-11-11 21:23:33,120] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmpomz50uun\blob: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:35:50,046] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:35:58,839] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:35:58,846] INFO in app: Received and saved file: blob
+[2025-11-11 21:35:58,914] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp0o79tw1m\blob: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:37:09,483] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:37:16,971] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:37:16,984] INFO in app: Received and saved file: blob
+[2025-11-11 21:37:17,082] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmplh42tnhd\blob: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:44:07,638] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:44:48,030] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:44:48,038] INFO in app: Received and saved file: blob
+[2025-11-11 21:44:48,108] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp7_at0a0y\blob: [WinError 2] The system cannot find the file specified
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 305, in convert_to_wav
+    pydub.AudioSegment.from_file(input_path).set_channels(1).set_frame_rate(16000).export(output_path, format='wav')
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\audio_segment.py", line 728, in from_file
+    info = mediainfo_json(orig_file, read_ahead_limit=read_ahead_limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\pydub\utils.py", line 274, in mediainfo_json
+    res = Popen(command, stdin=stdin_parameter, stdout=PIPE, stderr=PIPE)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1538, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+[2025-11-11 21:49:28,938] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:49:45,382] INFO in app: Processing request: gender=female (numeric=1)
+[2025-11-11 21:49:45,389] INFO in app: Saved temp file: blob
+[2025-11-11 21:50:09,723] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 21:50:15,362] ERROR in app: Unexpected error in /predict: AudioFeatureExtractor.extract_intensity_features() takes 2 positional arguments but 3 were given
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 278, in predict
+    df_features = extractor.extract_all_features(wav_path, class_label=gender_numeric)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 217, in extract_all_features
+    for func in all_feature_funcs: features.update(func(y, sr))
+                                                   ^^^^^^^^^^^
+TypeError: AudioFeatureExtractor.extract_intensity_features() takes 2 positional arguments but 3 were given
+[2025-11-11 21:52:27,432] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 21:52:36,181] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:52:36,458] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 21:52:42,085] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:52:50,077] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:52:50,519] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 50.05%, Agreement: 2/3, Gender: female
+[2025-11-11 21:53:12,629] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:53:13,080] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 21:53:13,365] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:53:31,085] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:53:31,095] ERROR in app: An unexpected error occurred in /predict: Input X contains NaN.
+SVC does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 500, in predict
+    y_pred_svm = svm_model.predict(X_test_scaled)[0]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\svm\_base.py", line 813, in predict
+    y = super().predict(X)
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\svm\_base.py", line 428, in predict
+    X = self._validate_for_predict(X)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\svm\_base.py", line 606, in _validate_for_predict
+    X = self._validate_data(
+        ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\base.py", line 633, in _validate_data
+    out = check_array(X, input_name="X", **check_params)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py", line 1064, in check_array
+    _assert_all_finite(
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py", line 123, in _assert_all_finite
+    _assert_all_finite_element_wise(
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\sklearn\utils\validation.py", line 172, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains NaN.
+SVC does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values
+[2025-11-11 21:54:10,363] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:54:10,497] INFO in app: Successfully converted AH_545806325-8A17002B-CFD3-4DCF-8854-04F0F2BFF21B.wav to WAV.
+[2025-11-11 21:54:10,950] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:54:17,843] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:54:18,035] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 72.64%, Agreement: 3/3, Gender: female
+[2025-11-11 21:55:10,902] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 21:55:11,068] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 21:55:11,188] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 21:55:30,831] INFO in app: Getting individual predictions from each model...
+[2025-11-11 21:55:31,098] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 78.40%, Agreement: 3/3, Gender: female
+[2025-11-11 22:10:43,922] INFO in app: Dynamically loaded 2 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-11 22:10:46,116] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 22:11:50,367] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 22:11:50,727] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:12:00,828] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:12:19,042] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:12:22,866] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 74.50%, Agreement: 3/3, Gender: female
+[2025-11-11 22:14:18,370] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-11 22:14:19,392] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 22:17:08,114] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-11 22:17:09,964] INFO in app: All models and scaler loaded successfully.
+[2025-11-11 22:18:45,723] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:18:46,340] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:18:57,320] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:19:14,192] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:19:14,724] INFO in app: Prediction successful. Predicted Label: Negative for Parkinson's Disease, Risk Score: 47.76%, Agreement: 2/3, Gender: male
+[2025-11-11 22:29:51,074] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 22:29:51,321] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:29:51,484] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:29:51,562] ERROR in app: An unexpected error occurred in /predict: when mode='interp', width=9 cannot exceed data.shape[axis]=4
+Traceback (most recent call last):
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 502, in predict
+    df_features = extractor.extract_all_features(wav_path, class_label=gender_numeric)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 424, in extract_all_features
+    features.update(self.extract_mfcc_features(y, sr))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\Desktop\hackshpere\flask-app\app.py", line 364, in extract_mfcc_features
+    delta_mfcc = librosa.feature.delta(mfccs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\91845\AppData\Local\Programs\Python\Python312\Lib\site-packages\librosa\feature\utils.py", line 109, in delta
+    raise ParameterError(
+librosa.util.exceptions.ParameterError: when mode='interp', width=9 cannot exceed data.shape[axis]=4
+[2025-11-11 22:31:49,096] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 22:31:50,110] INFO in app: Successfully converted dar_test.m4a to WAV.
+[2025-11-11 22:31:50,520] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:31:59,781] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:31:59,976] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 50.16%, Agreement: 2/3, Gender: female
+[2025-11-11 22:32:34,401] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:32:34,524] INFO in app: Successfully converted ES1.wav to WAV.
+[2025-11-11 22:32:35,036] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:32:40,242] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:32:40,454] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 74.19%, Agreement: 3/3, Gender: male
+[2025-11-11 22:33:20,620] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:33:21,018] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:33:21,212] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:33:32,528] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:33:32,767] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 63.93%, Agreement: 3/3, Gender: male
+[2025-11-11 22:33:48,301] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:33:48,535] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:33:48,647] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:33:53,493] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:33:53,699] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 77.51%, Agreement: 3/3, Gender: male
+[2025-11-11 22:35:22,195] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:35:22,511] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:35:22,753] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:35:40,672] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:35:40,879] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 64.25%, Agreement: 3/3, Gender: male
+[2025-11-11 22:36:26,330] INFO in app: Gender input: male (numeric: 0)
+[2025-11-11 22:36:26,945] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:36:27,322] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:36:47,093] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:36:47,294] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 79.74%, Agreement: 3/3, Gender: male
+[2025-11-11 22:45:57,954] INFO in app: Gender input: female (numeric: 1)
+[2025-11-11 22:45:58,245] INFO in app: Successfully converted blob to WAV.
+[2025-11-11 22:45:58,457] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-11 22:46:11,315] INFO in app: Getting individual predictions from each model...
+[2025-11-11 22:46:11,563] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 75.38%, Agreement: 3/3, Gender: female
+[2025-11-12 00:16:15,514] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 00:16:26,229] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 00:21:55,508] INFO in app: Received prediction request. Gender: male (numeric: 0)
+[2025-11-12 00:22:47,069] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 00:22:49,587] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 00:32:17,395] INFO in app: Processing an uploaded audio file.
+[2025-11-12 00:32:17,410] INFO in app: Received prediction request. Gender: male (numeric: 0)
+[2025-11-12 00:32:58,573] ERROR in app: Audio conversion failed for C:\Users\91845\AppData\Local\Temp\tmp51w1ozun\blob: Decoding failed. ffmpeg returned error code: 3753488571
+
+Output from ffmpeg/avlib:
+
+ffmpeg version 7.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers
+  built with gcc 14.2.0 (Rev1, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+  libavutil      59. 39.100 / 59. 39.100
+  libavcodec     61. 19.101 / 61. 19.101
+  libavformat    61.  7.100 / 61.  7.100
+  libavdevice    61.  3.100 / 61.  3.100
+  libavfilter    10.  4.100 / 10.  4.100
+  libswscale      8.  3.100 /  8.  3.100
+  libswresample   5.  3.100 /  5.  3.100
+  libpostproc    58.  3.100 / 58.  3.100
+[matroska,webm @ 0000023111605780] 0x00 at pos 36 (0x24) invalid as first byte of an EBML number
+[in#0 @ 0000023111605380] Error opening input: End of file
+Error opening input file C:\Users\91845\AppData\Local\Temp\tmp51w1ozun\blob.
+Error opening input files: End of file
+
+[2025-11-12 00:36:55,228] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 00:37:01,778] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 00:37:50,438] INFO in app: Gender input: male (numeric: 0)
+[2025-11-12 00:37:51,229] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 00:38:18,545] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 00:38:44,955] INFO in app: Getting individual predictions from each model...
+[2025-11-12 00:38:45,618] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 78.89%, Agreement: 3/3, Gender: male
+[2025-11-12 00:39:19,417] INFO in app: Gender input: female (numeric: 1)
+[2025-11-12 00:39:19,945] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 00:39:20,290] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 00:39:38,740] INFO in app: Getting individual predictions from each model...
+[2025-11-12 00:39:39,101] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 53.47%, Agreement: 2/3, Gender: female
+[2025-11-12 00:43:10,289] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 00:45:05,272] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 00:45:11,848] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 00:45:22,869] INFO in app: Gender input: female (numeric: 1)
+[2025-11-12 00:45:23,449] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 00:45:40,324] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 00:45:57,413] INFO in app: Getting individual predictions from each model...
+[2025-11-12 00:45:59,201] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 74.09%, Agreement: 3/3, Gender: female
+[2025-11-12 00:46:37,955] INFO in app: Gender input: female (numeric: 1)
+[2025-11-12 00:46:38,356] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 00:46:38,578] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 00:47:10,713] INFO in app: Getting individual predictions from each model...
+[2025-11-12 00:47:11,994] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 77.30%, Agreement: 3/3, Gender: female
+[2025-11-12 01:04:30,045] INFO in app: Gender input: female (numeric: 1)
+[2025-11-12 01:04:30,430] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 01:04:30,846] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 01:05:11,093] INFO in app: Getting individual predictions from each model...
+[2025-11-12 01:05:11,813] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 75.38%, Agreement: 3/3, Gender: female
+[2025-11-12 01:09:27,577] INFO in app: Gender input: female (numeric: 1)
+[2025-11-12 01:09:27,712] INFO in app: Successfully converted ES1.wav to WAV.
+[2025-11-12 01:09:28,075] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback.
+[2025-11-12 01:09:34,334] INFO in app: Getting individual predictions from each model...
+[2025-11-12 01:09:34,623] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 74.36%, Agreement: 3/3, Gender: female
+[2025-11-12 01:13:43,866] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 01:13:50,013] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 01:14:08,039] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 01:14:11,668] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 01:46:45,754] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 01:46:47,700] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 01:46:54,086] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 01:46:55,397] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 12:40:19,488] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 12:40:25,017] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 12:41:13,942] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 12:41:15,996] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 12:41:50,614] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 12:41:52,528] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 12:42:53,759] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 12:42:56,360] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:34:50,625] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:34:53,068] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:35:42,354] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:35:44,552] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:37:00,778] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:37:02,966] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:38:07,755] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:38:10,285] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:38:25,099] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:38:25,972] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:38:37,336] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:38:38,835] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:43:55,523] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:43:58,262] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:45:13,769] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:45:14,701] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:45:22,235] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:45:23,057] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:48:30,925] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:48:41,687] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 13:52:19,768] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 13:52:20,068] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 14:11:43,869] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 14:11:44,650] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 14:13:19,711] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 14:13:20,044] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 14:14:30,143] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 14:14:30,611] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 14:25:44,930] INFO in app: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 14:25:45,470] INFO in app: All models and scaler loaded successfully.
+[2025-11-12 14:34:38,961] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 14:34:54,916] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 14:35:03,416] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 75.19%, Agreement: 3/3, Gender: male
+[2025-11-12 14:36:00,632] INFO in app: Successfully converted blob to WAV.
+[2025-11-12 14:36:00,790] WARNING in app: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 14:36:07,204] INFO in app: Prediction successful. Predicted Label: Positive for Parkinson's Disease, Risk Score: 62.54%, Agreement: 3/3, Gender: female
+[2025-11-12 14:56:31,865] INFO in models: All models and scaler loaded successfully.
+[2025-11-12 14:56:31,869] INFO in utils: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 14:56:56,658] INFO in utils: Successfully converted blob to WAV.
+[2025-11-12 14:57:05,294] WARNING in features: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 14:57:21,110] INFO in app: Prediction successful. Result: Positive for Parkinson's Disease
+[2025-11-12 14:58:06,004] INFO in utils: Successfully converted AH_545622719-52C23861-6E0D-41E0-A3D8-9358C28C019B.wav to WAV.
+[2025-11-12 14:58:06,208] WARNING in features: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 14:58:17,732] INFO in app: Prediction successful. Result: Positive for Parkinson's Disease
+[2025-11-12 14:58:27,113] INFO in utils: Successfully converted blob to WAV.
+[2025-11-12 14:58:27,325] WARNING in features: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 14:58:37,691] INFO in app: Prediction successful. Result: Positive for Parkinson's Disease
+[2025-11-12 15:04:54,672] INFO in models: All models and scaler loaded successfully.
+[2025-11-12 15:04:54,725] INFO in utils: Dynamically loaded 27 audio samples from 'C:\Users\91845\Desktop\hackshpere\flask-app\static\audio'.
+[2025-11-12 15:05:42,558] INFO in utils: Successfully converted blob to WAV.
+[2025-11-12 15:05:51,462] WARNING in features: Praat error in jitter/shimmer extraction: Command "Get mean period" not available for given objects.. Using fallback values of 0.
+[2025-11-12 15:06:01,918] INFO in app: Prediction successful. Result: Positive for Parkinson's Disease

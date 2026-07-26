@@ -1,0 +1,16 @@
+flask==3.0.0
+librosa==0.10.1
+numpy==1.24.3
+pandas==2.0.3
+praat-parselmouth==0.4.3
+pydub==0.25.1
+scikit-learn==1.3.0
+joblib==1.3.2
+lightgbm==4.1.0
+scipy==1.11.3
+soundfile==0.12.1
+werkzeug==3.0.1
+noisereduce
+statsmodels
+gunicorn==21.2.0
+plotly

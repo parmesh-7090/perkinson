@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>VoicePD Detector</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-gauge@0.2.0/dist/chartjs-gauge.min.js"></script>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#008080",
+                        "accent": "#FF7F50",
+                        "background-light": "#F8F9FA",
+                        "background-dark": "#10221f",
+                        "card-light": "#FFFFFF",
+                        "card-dark": "#1A2E2A",
+                        "text-primary-light": "#343A40",
+                        "text-primary-dark": "#E0E0E0",
+                        "text-secondary-light": "#6C757D",
+                        "text-secondary-dark": "#A0A0A0",
+                        "border-light": "#DEE2E6",
+                        "border-dark": "#3A4D4A",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            min-height: 100vh;
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        .dark { color-scheme: dark; }
+        html, body { height: 100%; margin: 0; }
+        .fact-transition {
+            transition: opacity 0.5s ease-in-out;
+        }
+        .info-tooltip {
+            position: relative;
+        }
+        .info-tooltip .tooltip-text {
+            visibility: hidden;
+            width: 200px;
+            background-color: #555;
+            color: #fff;
+            text-align: center;
+            border-radius: 6px;
+            padding: 8px;
+            position: absolute;
+            z-index: 1;
+            bottom: 125%;
+            left: 50%;
+            margin-left: -100px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            font-size: 12px;
+        }
+        .info-tooltip:hover .tooltip-text {
+            visibility: visible;
+            opacity: 1;
+        }
+        #riskGauge {
+            max-width: 240px !important;
+            max-height: 240px !important;
+            width: 240px !important;
+            height: 240px !important;
+        }
+    </style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark h-screen overflow-hidden">
+    <div class="relative flex h-full">
+        <!-- Side Navigation -->
+        <!-- Side Navigation -->
+        <nav class="w-20 h-full bg-card-light/80 dark:bg-card-dark/80 backdrop-blur-sm border-r border-border-light dark:border-border-dark flex flex-col items-center py-6">
+            <!-- 
+                CHANGE: 
+                - Removed `space-y-8` from the class list above.
+                - Added `mb-8` margin-bottom to the logo container below for spacing.
+            -->
+            <div class="flex size-12 shrink-0 items-center justify-center text-primary mb-8">
+                <span class="material-symbols-outlined text-3xl">graphic_eq</span>
+            </div>
+
+            <!-- This section with `flex-1` will now grow and fill the available space -->
+            <div class="flex-1 flex flex-col space-y-6">
+                <a class="flex flex-col items-center gap-1 text-primary" href="#">
+                    <span class="material-symbols-outlined text-2xl">home</span>
+                    <span class="text-[10px] font-medium" data-lang-key="home">Home</span>
+                </a>
+                <a class="flex flex-col items-center gap-1 text-text-secondary-light dark:text-text-secondary-dark hover:text-primary transition-colors" href="/eda">
+                    <span class="material-symbols-outlined text-2xl">bar_chart</span>
+                    <span class="text-[10px] font-medium" data-lang-key="eda">EDA</span>
+                </a>
+                <a class="flex flex-col items-center gap-1 text-text-secondary-light dark:text-text-secondary-dark hover:text-primary transition-colors" href="/about">
+                    <span class="material-symbols-outlined text-2xl">info</span>
+                    <span class="text-[10px] font-medium" data-lang-key="about">About</span>
+                </a>
+            </div>
+
+            <!-- 
+                CHANGE: 
+                - Wrapped the Language and Theme sections in a new `div`.
+                - Added `space-y-6` to this new `div` to space them out vertically.
+                - This entire `div` will be pushed to the bottom.
+            -->
+            <div class="space-y-6">
+                <!-- Language & Status -->
+                <div class="px-2 text-center">
+                    <span id="online-status" class="text-xs font-bold"></span>
+                    <select id="language-switcher" class="w-full text-xs bg-background-light dark:bg-background-dark border-border-light dark:border-border-dark rounded focus:ring-primary focus:border-primary mt-1">
+                        <optgroup label="Translated">
+                            <option value="en">English</option>
+                            <option value="es">Español</option>
+                            <option value="hi">हिन्दी</option>
+                        </optgroup>
+                        <optgroup label="Live Translate (Online)">
+                            <option value="fr">Français</option>
+                            <option value="de">Deutsch</option>
+                            <option value="zh">中文</option>
+                            <option value="ja">日本語</option>
+                            <option value="ru">Русский</option>
+                            <option value="bn">বাংলা</option>
+                            <option value="ta">தமிழ்</option>
+                            <option value="te">తెలుగు</option>
+                            <option value="mr">मराठी</option>
+                            <option value="gu">ગુજરાતી</option>
+                            <option value="kn">ಕನ್ನಡ</option>
+                        </optgroup>
+                    </select>
+                </div>
+                <!-- Theme Toggle -->
+                <div class="flex size-12 shrink-0 items-center justify-center">
+                    <label class="relative inline-flex cursor-pointer items-center">
+                        <input type="checkbox" class="sr-only peer" id="theme-toggle">
+                        <div class="peer h-6 w-11 after:absolute after:left-[2px] after:top-[2px] after:h-5 after:w-5 after:rounded-full after:border after:border-gray-300 after:bg-white after:transition-all after:content-[''] peer-checked:bg-primary peer-checked:after:translate-x-full peer-checked:after:border-white peer-focus:outline-none peer-focus:ring-4 peer-focus:ring-primary"></div>
+                    </label>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div class="flex-1 flex flex-col overflow-hidden">
+            <!-- Hero Section -->
+            <div class="relative bg-primary text-white p-8 overflow-hidden">
+                <div class="relative z-10">
+                    <h1 class="text-4xl font-bold mb-2" data-lang-key="mainTitle">VoicePD Detector</h1>
+                    <p class="text-white/80" data-lang-key="mainSubtitle">Early detection through voice analysis</p>
+                </div>
+                <div class="absolute inset-0 bg-black/10"></div>
+                <div class="absolute -right-4 -bottom-4 text-white/10">
+                    <span class="material-symbols-outlined text-[200px]">mic</span>
+                </div>
+            </div>
+            <!-- Main Content Area -->
+            <main class="flex-1 overflow-y-auto p-6">
+                <!-- How to Use Section -->
+                <div id="howToUseSection" class="mb-8 max-w-4xl mx-auto">
+                    <div class="text-center mb-6">
+                        <h2 class="text-2xl font-bold text-text-primary-light dark:text-text-primary-dark" data-lang-key="howToUseTitle">How It Works</h2>
+                        <p class="text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="howToUseSubtitle">A simple 4-step process to analyze your voice.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-6 items-start">
+                        <!-- Step 1 -->
+                        <div class="flex items-center gap-4">
+                            <div class="flex-shrink-0 size-12 bg-primary/10 rounded-full flex items-center justify-center text-primary font-bold text-xl">1</div>
+                            <div>
+                                <h3 class="font-bold text-text-primary-light dark:text-text-primary-dark" data-lang-key="step1Title">Choose Method</h3>
+                                <p class="text-sm text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="step1Desc">Record, upload, or use a sample audio file.</p>
+                            </div>
+                        </div>
+                        <!-- Step 2 -->
+                        <div class="flex items-center gap-4">
+                            <div class="flex-shrink-0 size-12 bg-accent/10 rounded-full flex items-center justify-center text-accent font-bold text-xl">2</div>
+                            <div>
+                                <h3 class="font-bold text-text-primary-light dark:text-text-primary-dark" data-lang-key="step2Title">Select Gender</h3>
+                                <p class="text-sm text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="step2Desc">Choose Male or Female for a more accurate analysis.</p>
+                            </div>
+                        </div>
+                        <!-- Step 3 -->
+                        <div class="flex items-center gap-4">
+                            <div class="flex-shrink-0 size-12 bg-purple-500/10 rounded-full flex items-center justify-center text-purple-500 font-bold text-xl">3</div>
+                            <div>
+                                <h3 class="font-bold text-text-primary-light dark:text-text-primary-dark" data-lang-key="step3Title">Analyze Audio</h3>
+                                <p class="text-sm text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="step3Desc">Click the 'Analyze' button to start the process.</p>
+                            </div>
+                        </div>
+                        <!-- Step 4 -->
+                        <div class="flex items-center gap-4">
+                            <div class="flex-shrink-0 size-12 bg-green-500/10 rounded-full flex items-center justify-center text-green-500 font-bold text-xl">4</div>
+                            <div>
+                                <h3 class="font-bold text-text-primary-light dark:text-text-primary-dark" data-lang-key="step4Title">View Results</h3>
+                                <p class="text-sm text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="step4Desc">Get your risk score and detailed insights.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Action Tabs -->
+                <div id="tabsGrid" class="grid grid-cols-3 gap-6 mb-8">
+                    <button class="tab-button group" data-tab="record">
+                        <div class="aspect-square rounded-2xl bg-gradient-to-br from-primary/10 to-primary/5 border border-primary/20 p-6 flex flex-col items-center justify-center gap-4 hover:scale-105 transition-all">
+                            <span class="material-symbols-outlined text-2xl text-primary group-hover:scale-110 transition-transform">mic</span>
+                            <span class="text-text-primary-light dark:text-text-primary-dark font-medium" data-lang-key="recordVoice">Record Voice</span>
+                        </div>
+                    </button>
+                    <button class="tab-button group" data-tab="upload">
+                        <div class="aspect-square rounded-2xl bg-gradient-to-br from-accent/10 to-accent/5 border border-accent/20 p-6 flex flex-col items-center justify-center gap-4 hover:scale-105 transition-all">
+                            <span class="material-symbols-outlined text-2xl text-accent group-hover:scale-110 transition-transform">upload_file</span>
+                            <span class="text-text-primary-light dark:text-text-primary-dark font-medium" data-lang-key="uploadAudio">Upload Audio</span>
+                        </div>
+                    </button>
+                    <button class="tab-button group" data-tab="samples">
+                        <div class="aspect-square rounded-2xl bg-gradient-to-br from-purple-500/10 to-purple-500/5 border border-purple-500/20 p-6 flex flex-col items-center justify-center gap-4 hover:scale-105 transition-all">
+                            <span class="material-symbols-outlined text-2xl text-purple-500 group-hover:scale-110 transition-transform">library_music</span>
+                            <span class="text-text-primary-light dark:text-text-primary-dark font-medium" data-lang-key="trySamples">Try Samples</span>
+                        </div>
+                    </button>
+                </div>
+                <!-- Tab Content Areas -->
+                <div class="w-full space-y-6">
+                    <!-- Record Tab -->
+                    <div id="record-tab" class="tab-content">
+                        <div class="max-w-2xl mx-auto">
+                            <div class="bg-card-light dark:bg-card-dark rounded-2xl p-8 border border-border-light dark:border-border-dark">
+                                <div class="text-center mb-8">
+                                    <h3 class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark mb-2" data-lang-key="recordTitle">Voice Recording</h3>
+                                    <p class="text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="recordDesc">Record a sustained "ahhh" sound for 3-5 seconds</p>
+                                </div>
+                                <!-- Error message box -->
+                                <div id="recordingError" class="hidden mb-6 p-4 rounded-xl bg-red-50 dark:bg-red-900/10 border border-red-200 dark:border-red-800">
+                                    <p class="text-red-600 dark:text-red-400 flex items-center gap-2">
+                                        <span class="material-symbols-outlined">error</span>
+                                        <span id="errorMessage" data-lang-key="micErrorRequired">Microphone access is required for recording.</span>
+                                    </p>
+                                    <button id="retryMicAccess" class="mt-2 text-sm text-primary hover:underline" data-lang-key="tryAgain">Try again</button>
+                                </div>
+                                <div class="flex justify-center gap-4 mb-6">
+                                    <button id="startRecord" class="flex items-center gap-2 px-8 py-4 rounded-xl bg-primary text-white font-medium shadow-lg hover:shadow-primary/20 hover:scale-105 transition-all">
+                                        <span class="material-symbols-outlined">mic</span> <span data-lang-key="startRecording">Start Recording</span>
+                                    </button>
+                                    <button id="stopRecord" class="hidden flex items-center gap-2 px-8 py-4 rounded-xl bg-red-500 text-white font-medium shadow-lg hover:shadow-red-500/20" disabled>
+                                        <span class="material-symbols-outlined">stop</span> <span data-lang-key="stop">Stop</span>
+                                    </button>
+                                </div>
+                                <div id="recordingIndicator" class="text-center hidden">
+                                    <div class="relative inline-flex items-center justify-center size-16 rounded-full bg-primary/10 mb-4">
+                                        <span class="material-symbols-outlined text-primary text-3xl animate-pulse">fiber_manual_record</span>
+                                        <div class="absolute inset-0 rounded-full border-2 border-primary/50 animate-ping"></div>
+                                    </div>
+                                    <p class="text-primary font-medium flex items-center justify-center gap-2">
+                                        <span data-lang-key="recordingInProgress">Recording in progress</span>
+                                        <span class="inline-flex gap-1">
+                                            <span class="w-1 h-1 bg-primary rounded-full animate-bounce" style="animation-delay: 0s"></span>
+                                            <span class="w-1 h-1 bg-primary rounded-full animate-bounce" style="animation-delay: 0.2s"></span>
+                                            <span class="w-1 h-1 bg-primary rounded-full animate-bounce" style="animation-delay: 0.4s"></span>
+                                        </span>
+                                    </p>
+                                    <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm mt-2" id="recordingTimer"></p>
+                                </div>
+                                <div class="mt-6 bg-background-light dark:bg-background-dark rounded-xl p-4">
+                                    <audio id="recordedAudio" class="w-full mx-auto hidden" controls></audio>
+                                </div>
+                                <!-- Gender Selection for Record -->
+                                <div id="genderSelectionRecord" class="hidden mt-6 space-y-4">
+                                    <h4 class="text-lg font-medium text-text-primary-light dark:text-text-primary-dark text-center" data-lang-key="selectGender">Select Gender for Analysis</h4>
+                                    <div class="flex gap-6 justify-center">
+                                        <label class="flex items-center gap-2 cursor-pointer">
+                                            <input type="radio" name="genderRecord" value="male" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                            <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="male">Male</span>
+                                        </label>
+                                        <label class="flex items-center gap-2 cursor-pointer">
+                                            <input type="radio" name="genderRecord" value="female" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                            <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="female">Female</span>
+                                        </label>
+                                    </div>
+                                    <button id="analyzeRecord" class="w-full flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-medium shadow-lg hover:shadow-accent/20 hover:scale-105 transition-all">
+                                        <span class="material-symbols-outlined">analyze</span> <span data-lang-key="analyzeAudioBtn">Analyze Audio</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Upload Tab -->
+                    <div id="upload-tab" class="tab-content hidden">
+                        <div class="max-w-2xl mx-auto">
+                            <div class="bg-card-light dark:bg-card-dark rounded-2xl p-8 border border-border-light dark:border-border-dark">
+                                <div class="text-center mb-8">
+                                    <h3 class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark mb-2" data-lang-key="uploadTitle">Upload Audio</h3>
+                                    <p class="text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="uploadDesc">Select an audio file for analysis</p>
+                                </div>
+                                <form id="uploadForm" class="space-y-6">
+                                    <div class="relative">
+                                        <input type="file" id="audioFile" name="audioFile" accept="audio/*" class="hidden">
+                                        <label for="audioFile" id="uploadLabel" class="flex flex-col items-center justify-center gap-4 p-8 border-2 border-dashed border-border-light dark:border-border-dark rounded-xl cursor-pointer hover:border-primary transition-colors">
+                                            <span class="material-symbols-outlined text-4xl text-primary">cloud_upload</span>
+                                            <div class="text-center">
+                                                <p class="text-text-primary-light dark:text-text-primary-dark font-medium" data-lang-key="clickToUpload">Click to upload audio file</p>
+                                                <p class="text-text-secondary-light dark:text-text-secondary-dark text-sm" id="fileName" data-lang-key="fileTypes">WAV, MP3, or M4A</p>
+                                            </div>
+                                        </label>
+                                    </div>
+                                    <!-- Gender Selection for Upload -->
+                                    <div class="space-y-4">
+                                        <h4 class="text-lg font-medium text-text-primary-light dark:text-text-primary-dark text-center" data-lang-key="selectGender">Select Gender for Analysis</h4>
+                                        <div class="flex gap-6 justify-center">
+                                            <label class="flex items-center gap-2 cursor-pointer">
+                                                <input type="radio" name="gender" value="male" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                                <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="male">Male</span>
+                                            </label>
+                                            <label class="flex items-center gap-2 cursor-pointer">
+                                                <input type="radio" name="gender" value="female" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                                <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="female">Female</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <button type="submit" class="w-full flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-medium shadow-lg hover:shadow-accent/20 hover:scale-105 transition-all">
+                                        <span class="material-symbols-outlined">analyze</span> <span data-lang-key="analyzeAudioBtn">Analyze Audio</span>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Samples Tab -->
+                    <div id="samples-tab" class="tab-content hidden">
+                        <div class="max-w-2xl mx-auto">
+                            <div class="bg-card-light dark:bg-card-dark rounded-2xl p-8 border border-border-light dark:border-border-dark">
+                                <div class="text-center mb-8">
+                                    <h3 class="text-xl font-bold text-text-primary-light dark:text-text-primary-dark mb-2" data-lang-key="samplesTitle">Sample Audio</h3>
+                                    <p class="text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="samplesDesc">Try our pre-recorded samples</p>
+                                </div>
+                                <div class="space-y-6">
+                                    <select id="defaultAudio" class="w-full px-4 py-3 rounded-xl border border-border-light dark:border-border-dark bg-background-light dark:bg-background-dark text-text-primary-light dark:text-text-primary-dark focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all">
+                                        {% for audio in default_audios %}
+                                        <option value="{{ audio.file }}">{{ audio.name }}</option>
+                                        {% endfor %}
+                                    </select>
+                                    <div class="bg-background-light dark:bg-background-dark rounded-xl p-4">
+                                        <audio id="defaultPlayer" controls class="w-full">
+                                            <source src="" type="audio/wav">
+                                        </audio>
+                                    </div>
+                                    <!-- Gender Selection for Samples -->
+                                    <div class="space-y-4">
+                                        <h4 class="text-lg font-medium text-text-primary-light dark:text-text-primary-dark text-center" data-lang-key="selectGender">Select Gender for Analysis</h4>
+                                        <div class="flex gap-6 justify-center">
+                                            <label class="flex items-center gap-2 cursor-pointer">
+                                                <input type="radio" name="genderSample" value="male" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                                <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="male">Male</span>
+                                            </label>
+                                            <label class="flex items-center gap-2 cursor-pointer">
+                                                <input type="radio" name="genderSample" value="female" class="rounded border-border-light dark:border-border-dark focus:ring-primary">
+                                                <span class="text-text-primary-light dark:text-text-primary-dark" data-lang-key="female">Female</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <button id="analyzeDefault" class="w-full flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-purple-500 text-white font-medium shadow-lg hover:shadow-purple-500/20 hover:scale-105 transition-all">
+                                        <span class="material-symbols-outlined">play_arrow</span> <span data-lang-key="analyzeSampleBtn">Analyze Sample</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Progress Indicator -->
+                    <div id="progressContainer" class="hidden max-w-2xl mx-auto mt-8">
+                        <div class="bg-card-light dark:bg-card-dark rounded-2xl p-6 border border-border-light dark:border-border-dark">
+                            <div class="flex items-center justify-center mb-6">
+                               <div class="inline-flex items-center justify-center size-16 rounded-full bg-primary/10">
+                                   <span class="material-symbols-outlined text-primary text-3xl animate-spin">autorenew</span>
+                               </div>
+                            </div>
+                            <p class="text-primary font-medium text-center" data-lang-key="analyzing">Analyzing Audio... Please wait.</p>
+                            <div class="flex justify-center mt-4">
+                                <div class="w-full bg-background-light dark:bg-background-dark rounded-full h-2">
+                                    <div id="progressBar" class="bg-primary h-2 rounded-full transition-all duration-300" style="width: 0%"></div>
+                                </div>
+                            </div>
+                            <!-- Facts during analysis -->
+                            <div class="mt-6">
+                                <h4 class="text-primary font-medium text-center mb-2" data-lang-key="factTitle">Interesting Fact</h4>
+                                <p class="text-text-secondary-light dark:text-text-secondary-dark text-center mb-4 text-sm" data-lang-key="factDesc">Converting your time into interesting learning! Click or wait for the next fact.</p>
+                                <div id="factsContainer" class="bg-background-light/50 dark:bg-background-dark/50 rounded-xl p-4 cursor-pointer max-h-32 overflow-hidden">
+                                    <div id="currentFact" class="p-4 bg-card-light dark:bg-card-dark rounded-lg border border-border-light dark:border-border-dark h-20 flex items-center justify-center fact-transition overflow-hidden">
+                                        <p id="factText" class="text-sm text-text-primary-light dark:text-text-primary-dark text-center break-words"></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Results -->
+                    <div id="resultsContainer" class="hidden max-w-2xl mx-auto">
+                        <div class="bg-card-light dark:bg-card-dark rounded-2xl p-8 border border-border-light dark:border-border-dark">
+                            <div class="text-center mb-8">
+                                <div class="inline-flex items-center justify-center size-16 rounded-full bg-primary/10 mb-4">
+                                    <span class="material-symbols-outlined text-primary text-3xl">analytics</span>
+                                </div>
+                                <div class="flex items-center justify-center gap-2 mb-2">
+                                    <h3 id="predictedLabel" class="text-2xl font-bold text-text-primary-light dark:text-text-primary-dark"></h3>
+                                </div>
+                                <p class="text-text-secondary-light dark:text-text-secondary-dark" data-lang-key="resultsTitle">Analysis Results</p>
+                            </div>
+
+                            <!-- Risk Gauge -->
+                            <div class="bg-background-light dark:bg-background-dark rounded-xl p-6 mb-8">
+                                <div class="flex justify-center mb-4">
+                                    <canvas id="riskGauge" width="240" height="240"></canvas>
+                                </div>
+                                <div class="flex items-center justify-center gap-2">
+                                    <p id="riskScore" class="text-center text-xl font-medium text-text-primary-light dark:text-text-primary-dark"></p>
+                                    <div class="info-tooltip">
+                                        <span class="material-symbols-outlined text-primary text-xl cursor-help">info</span>
+                                        <span class="tooltip-text" data-lang-key="riskScoreTooltip">This is the average probability score from the ensemble of models, indicating the likelihood of a positive result.</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Analysis Details Section -->
+                            <div id="resultDetails" class="space-y-4 mb-8 p-6 bg-background-light dark:bg-background-dark rounded-xl border border-border-light dark:border-border-dark">
+                                <h4 class="text-lg font-bold text-text-primary-light dark:text-text-primary-dark text-center mb-4" data-lang-key="analysisDetails">Analysis Details</h4>
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">groups</span>
+                                    <div>
+                                        <p class="font-semibold text-text-primary-light dark:text-text-primary-dark" data-lang-key="modelAgreement">Model Agreement</p>
+                                        <p id="resultAgreement" class="text-sm text-text-secondary-light dark:text-text-secondary-dark"></p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">psychology</span>
+                                    <div>
+                                        <p class="font-semibold text-text-primary-light dark:text-text-primary-dark" data-lang-key="predictionBasis">Prediction Basis</p>
+                                        <p id="resultBasis" class="text-sm text-text-secondary-light dark:text-text-secondary-dark"></p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <span class="material-symbols-outlined text-primary mt-1">percent</span>
+                                    <div>
+                                        <p class="font-semibold text-text-primary-light dark:text-text-primary-dark" data-lang-key="avgConfidence">Average Confidence</p>
+                                        <p id="resultConfidence" class="text-sm text-text-secondary-light dark:text-text-secondary-dark"></p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button id="analyzeAgain" class="w-full flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-accent text-white font-medium shadow-lg hover:shadow-accent/20 hover:scale-105 transition-all">
+                                <span class="material-symbols-outlined">refresh</span> <span data-lang-key="analyzeAgain">Analyze Again</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+            <!-- Floating Action Button -->
+            <button id="quickRecord" class="fixed bottom-8 right-8 flex items-center justify-center size-16 rounded-full bg-primary text-white shadow-lg hover:shadow-primary/20 hover:scale-110 transition-all z-50">
+                <span class="material-symbols-outlined text-2xl">mic</span>
+            </button>
+        </div>
+    </div>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // =========================================================================
+            // MULTI-LANGUAGE SUPPORT (CORRECTED & ASYNC-SAFE)
+            // =========================================================================
+            const translations = {
+                en: {
+                    online: "🟢 Online", offline: "🔴 Offline",
+                    home: "Home", eda: "EDA", about: "About", mainTitle: "VoicePD Detector", mainSubtitle: "Early detection through voice analysis",
+                    howToUseTitle: "How It Works", howToUseSubtitle: "A simple 4-step process to analyze your voice.", step1Title: "Choose Method", step1Desc: "Record, upload, or use a sample audio file.", step2Title: "Select Gender", step2Desc: "Choose Male or Female for a more accurate analysis.", step3Title: "Analyze Audio", step3Desc: "Click the 'Analyze' button to start the process.", step4Title: "View Results", step4Desc: "Get your risk score and detailed insights.",
+                    recordVoice: "Record Voice", uploadAudio: "Upload Audio", trySamples: "Try Samples",
+                    recordTitle: "Voice Recording", recordDesc: "Record a sustained \"ahhh\" sound for 3-5 seconds", micErrorRequired: "Microphone access is required for recording.", tryAgain: "Try again", startRecording: "Start Recording", stop: "Stop", recordingInProgress: "Recording in progress", secondsRemaining: (s) => `${s} seconds remaining...`,
+                    selectGender: "Select Gender for Analysis", male: "Male", female: "Female", analyzeAudioBtn: "Analyze Audio", analyzeSampleBtn: "Analyze Sample",
+                    uploadTitle: "Upload Audio", uploadDesc: "Select an audio file for analysis", clickToUpload: "Click to upload audio file", fileTypes: "WAV, MP3, or M4A",
+                    samplesTitle: "Sample Audio", samplesDesc: "Try our pre-recorded samples",
+                    analyzing: "Analyzing Audio... Please wait.", factTitle: "Interesting Fact", factDesc: "Converting your time into interesting learning! Click or wait for the next fact.",
+                    resultsTitle: "Analysis Results", riskScoreLabel: "Risk Score", riskScoreTooltip: "This is the average probability score from the ensemble of models, indicating the likelihood of a positive result.", analysisDetails: "Analysis Details", modelAgreement: "Model Agreement", predictionBasis: "Prediction Basis", avgConfidence: "Average Confidence", confidenceDesc: (val) => `The models that agreed on the result had an average confidence of ${val}.`, analyzeAgain: "Analyze Again",
+                    micDenied: "Microphone access was denied. Please allow it in your browser settings.", micNotFound: "No microphone was found. Please connect a microphone and try again.", micInUse: "The microphone is already in use by another application.", micBlocked: "Microphone access is blocked by your browser settings (e.g., on an insecure http:// site).", micGenericError: (err) => `An unexpected error occurred: ${err}`, noAudioData: "No audio data was recorded. Please ensure your microphone is working and try again.",
+                    alertSelectGender: "Please select a gender for accurate analysis.", alertNoRecording: "No audio has been recorded. Please record your voice first.", alertSelectFile: "Please select an audio file.", alertSelectSample: "Please select a sample audio file.", alertSampleLoadError: (err) => `Error loading sample: ${err}`,
+                    liveTranslateOffline: "Live translation requires an internet connection. Showing English instead."
+                },
+                es: {
+                    online: "🟢 En línea", offline: "🔴 Desconectado",
+                    home: "Inicio", eda: "Análisis", about: "Acerca de", mainTitle: "Detector VoicePD", mainSubtitle: "Detección temprana a través del análisis de voz",
+                    howToUseTitle: "Cómo Funciona", howToUseSubtitle: "Un proceso simple de 4 pasos para analizar tu voz.", step1Title: "Elige Método", step1Desc: "Graba, sube o usa un archivo de audio de muestra.", step2Title: "Selecciona Género", step2Desc: "Elige Masculino o Femenino para un análisis más preciso.", step3Title: "Analiza el Audio", step3Desc: "Haz clic en el botón 'Analizar' para iniciar el proceso.", step4Title: "Ver Resultados", step4Desc: "Obtén tu puntuación de riesgo y detalles.",
+                    recordVoice: "Grabar Voz", uploadAudio: "Subir Audio", trySamples: "Probar Muestras",
+                    recordTitle: "Grabación de Voz", recordDesc: "Graba un sonido \"ahhh\" sostenido durante 3-5 segundos", micErrorRequired: "Se requiere acceso al micrófono para grabar.", tryAgain: "Intentar de nuevo", startRecording: "Iniciar Grabación", stop: "Detener", recordingInProgress: "Grabando...", secondsRemaining: (s) => `${s} segundos restantes...`,
+                    selectGender: "Selecciona el Género para el Análisis", male: "Masculino", female: "Femenino", analyzeAudioBtn: "Analizar Audio", analyzeSampleBtn: "Analizar Muestra",
+                    uploadTitle: "Subir Audio", uploadDesc: "Selecciona un archivo de audio para analizar", clickToUpload: "Haz clic para subir un archivo de audio", fileTypes: "WAV, MP3, o M4A",
+                    samplesTitle: "Audio de Muestra", samplesDesc: "Prueba nuestras muestras pregrabadas",
+                    analyzing: "Analizando Audio... Por favor espera.", factTitle: "Dato Interesante", factDesc: "¡Convirtiendo tu tiempo en aprendizaje! Haz clic o espera el siguiente dato.",
+                    resultsTitle: "Resultados del Análisis", riskScoreLabel: "Puntuación de Riesgo", riskScoreTooltip: "Esta es la puntuación de probabilidad promedio del conjunto de modelos, que indica la probabilidad de un resultado positivo.", analysisDetails: "Detalles del Análisis", modelAgreement: "Concordancia del Modelo", predictionBasis: "Base de la Predicción", avgConfidence: "Confianza Promedio", confidenceDesc: (val) => `Los modelos que coincidieron en el resultado tuvieron una confianza promedio de ${val}.`, analyzeAgain: "Analizar de Nuevo",
+                    micDenied: "Se denegó el acceso al micrófono. Permítelo en la configuración de tu navegador.", micNotFound: "No se encontró ningún micrófono. Conecta un micrófono e inténtalo de nuevo.", micInUse: "El micrófono ya está en uso por otra aplicación.", micBlocked: "El acceso al micrófono está bloqueado por la configuración de tu navegador (por ejemplo, en un sitio http:// inseguro).", micGenericError: (err) => `Ocurrió un error inesperado: ${err}`, noAudioData: "No se grabaron datos de audio. Asegúrate de que tu micrófono funcione e inténtalo de nuevo.",
+                    alertSelectGender: "Por favor, selecciona un género para un análisis preciso.", alertNoRecording: "No se ha grabado ningún audio. Por favor, graba tu voz primero.", alertSelectFile: "Por favor, selecciona un archivo de audio.", alertSelectSample: "Por favor, selecciona un archivo de audio de muestra.", alertSampleLoadError: (err) => `Error al cargar la muestra: ${err}`,
+                    liveTranslateOffline: "La traducción en vivo requiere conexión a internet. Mostrando en inglés en su lugar."
+                },
+                hi: {
+                    online: "🟢 ऑनलाइन", offline: "🔴 ऑफ़लाइन",
+                    home: "होम", eda: "ईडीए", about: "बारे में", mainTitle: "वॉइसपीडी डिटेक्टर", mainSubtitle: "आवाज विश्लेषण के माध्यम से शीघ्र पहचान",
+                    howToUseTitle: "यह कैसे काम करता है", howToUseSubtitle: "आपकी आवाज का विश्लेषण करने के लिए एक सरल 4-चरणीय प्रक्रिया।", step1Title: "विधि चुनें", step1Desc: "रिकॉर्ड करें, अपलोड करें, या सैंपल ऑडियो फ़ाइल का उपयोग करें।", step2Title: "लिंग चुनें", step2Desc: "अधिक सटीक विश्लेषण के लिए पुरुष या महिला चुनें।", step3Title: "ऑडियो का विश्लेषण करें", step3Desc: "प्रक्रिया शुरू करने के लिए 'विश्लेषण करें' बटन पर क्लिक करें।", step4Title: "परिणाम देखें", step4Desc: "अपना जोखिम स्कोर और विस्तृत जानकारी प्राप्त करें।",
+                    recordVoice: "आवाज रिकॉर्ड करें", uploadAudio: "ऑडियो अपलोड करें", trySamples: "सैंपल आजमाएं",
+                    recordTitle: "आवाज रिकॉर्डिंग", recordDesc: "3-5 सेकंड के लिए एक निरंतर \"आआह\" ध्वनि रिकॉर्ड करें", micErrorRequired: "रिकॉर्डिंग के लिए माइक्रोफ़ोन एक्सेस आवश्यक है।", tryAgain: "पुनः प्रयास करें", startRecording: "रिकॉर्डिंग शुरू करें", stop: "रोकें", recordingInProgress: "रिकॉर्डिंग जारी है", secondsRemaining: (s) => `${s} सेकंड शेष...`,
+                    selectGender: "विश्लेषण के लिए लिंग चुनें", male: "पुरुष", female: "महिला", analyzeAudioBtn: "ऑडियो का विश्लेषण करें", analyzeSampleBtn: "सैंपल का विश्लेषण करें",
+                    uploadTitle: "ऑडियो अपलोड करें", uploadDesc: "विश्लेषण के लिए एक ऑडियो फ़ाइल चुनें", clickToUpload: "ऑडियो फ़ाइल अपलोड करने के लिए क्लिक करें", fileTypes: "WAV, MP3, या M4A",
+                    samplesTitle: "सैंपल ऑडियो", samplesDesc: "हमारे पूर्व-रिकॉर्डेड सैंपल आजमाएं",
+                    analyzing: "ऑडियो का विश्लेषण हो रहा है... कृपया प्रतीक्षा करें।", factTitle: "रोचक तथ्य", factDesc: "अपने समय को रोचक सीखने में परिवर्तित करना! अगले तथ्य के लिए क्लिक करें या प्रतीक्षा करें।",
+                    resultsTitle: "विश्लेषण परिणाम", riskScoreLabel: "जोखिम स्कोर", riskScoreTooltip: "यह मॉडल के समूह से औसत संभाव्यता स्कोर है, जो एक सकारात्मक परिणाम की संभावना को दर्शाता है।", analysisDetails: "विश्लेषण विवरण", modelAgreement: "मॉडल समझौता", predictionBasis: "भविष्यवाणी का आधार", avgConfidence: "औसत आत्मविश्वास", confidenceDesc: (val) => `परिणाम पर सहमत होने वाले मॉडलों का औसत आत्मविश्वास ${val} था।`, analyzeAgain: "फिर से विश्लेषण करें",
+                    micDenied: "माइक्रोफ़ोन एक्सेस अस्वीकार कर दिया गया था। कृपया इसे अपनी ब्राउज़र सेटिंग्स में अनुमति दें।", micNotFound: "कोई माइक्रोफ़ोन नहीं मिला। कृपया एक माइक्रोफ़ोन कनेक्ट करें और पुनः प्रयास करें।", micInUse: "माइक्रोफ़ोन पहले से ही किसी अन्य एप्लिकेशन द्वारा उपयोग में है।", micBlocked: "आपकी ब्राउज़र सेटिंग्स द्वारा माइक्रोफ़ोन एक्सेस अवरुद्ध है (उदाहरण के लिए, एक असुरक्षित http:// साइट पर)।", micGenericError: (err) => `एक अप्रत्याशित त्रुटि हुई: ${err}`, noAudioData: "कोई ऑडियो डेटा रिकॉर्ड नहीं किया गया था। कृपया सुनिश्चित करें कि आपका माइक्रोफ़ोन काम कर रहा है और पुनः प्रयास करें।",
+                    alertSelectGender: "सटीक विश्लेषण के लिए कृपया एक लिंग चुनें।", alertNoRecording: "कोई ऑडियो रिकॉर्ड नहीं किया गया है। कृपया पहले अपनी आवाज रिकॉर्ड करें।", alertSelectFile: "कृपया एक ऑडियो फ़ाइल चुनें।", alertSelectSample: "कृपया एक सैंपल ऑडियो फ़ाइल चुनें।", alertSampleLoadError: (err) => `सैंपल लोड करने में त्रुटि: ${err}`,
+                    liveTranslateOffline: "लाइव अनुवाद के लिए इंटरनेट कनेक्शन की आवश्यकता है। इसके बजाय अंग्रेजी दिखाई जा रही है।"
+                }
+            };
+
+            const langSwitcher = document.getElementById('language-switcher');
+            const onlineStatusEl = document.getElementById('online-status');
+            const preTranslatedLangs = ['en', 'es', 'hi'];
+            let currentLang = 'en';
+            let currentTranslation = translations.en;
+            let translationAlertShown = false;
+
+            /** Simulates a live translation API call. Robust to offline status. */
+            async function liveTranslate(text, lang) {
+                if (!navigator.onLine) return text; // Fallback to English if offline
+                if (!text) return "";
+                await new Promise(resolve => setTimeout(resolve, 5)); // Simulate network latency
+                return `[${lang}] ${text}`;
+            }
+
+            /**
+             * Generates a complete translation object for a given language.
+             * Uses pre-loaded translations or fetches them via "live translate".
+             */
+            async function getTranslationObject(lang) {
+                if (preTranslatedLangs.includes(lang)) {
+                    return translations[lang];
+                }
+
+                const englishStrings = translations.en;
+                const newTranslations = { ...englishStrings }; // Start with English as a base
+                
+                const translationPromises = Object.keys(englishStrings).map(async key => {
+                    const value = englishStrings[key];
+                    if (typeof value === 'string') {
+                        newTranslations[key] = await liveTranslate(value, lang);
+                    }
+                });
+
+                await Promise.all(translationPromises);
+                return newTranslations;
+            }
+            
+            /**
+             * Applies a translation object to the DOM. This function is synchronous.
+             */
+            function applyTranslations(translationObj) {
+                document.querySelectorAll('[data-lang-key]').forEach(el => {
+                    const key = el.dataset.langKey;
+                    if (translationObj[key] && typeof translationObj[key] === 'string') {
+                        el.innerText = translationObj[key];
+                    }
+                });
+            }
+
+            /**
+             * Main function to change the application's language.
+             */
+            async function setLanguage(lang) {
+                if (!lang) return;
+                const isLiveTranslate = !preTranslatedLangs.includes(lang);
+
+                if (isLiveTranslate && !navigator.onLine) {
+                    if (!translationAlertShown) {
+                        alert(currentTranslation.liveTranslateOffline);
+                        translationAlertShown = true;
+                    }
+                    langSwitcher.value = currentLang; // Revert selection in UI
+                    return;
+                }
+                
+                // Set global state
+                currentLang = lang;
+                document.documentElement.lang = lang;
+                localStorage.setItem('userLanguage', lang);
+                langSwitcher.value = lang;
+
+                // Fetch the translation object and apply it
+                currentTranslation = await getTranslationObject(lang);
+                applyTranslations(currentTranslation);
+                updateOnlineStatus(); // Also translate the online/offline status text
+            }
+            
+            function updateOnlineStatus() {
+                const isOnline = navigator.onLine;
+                const statusKey = isOnline ? 'online' : 'offline';
+                onlineStatusEl.textContent = currentTranslation[statusKey];
+                onlineStatusEl.style.color = isOnline ? '#22c55e' : '#ef4444';
+            }
+
+            function initLanguage() {
+                const savedLang = localStorage.getItem('userLanguage');
+                const browserLang = navigator.language.split('-')[0];
+                let langToUse = 'en'; // Default
+                
+                // Prioritize saved language if it exists in the dropdown
+                if (savedLang && [...langSwitcher.options].some(opt => opt.value === savedLang)) {
+                    langToUse = savedLang;
+                } 
+                // Then try browser language if it's fully supported
+                else if (preTranslatedLangs.includes(browserLang)) {
+                    langToUse = browserLang;
+                }
+                
+                setLanguage(langToUse);
+            }
+
+            // Facts data
+            const facts = [ "The cause of Parkinson's disease (PD) is largely unknown, and there is currently no cure.", "Genetics account for about 10-15% of all PD cases.", "PD is a progressive movement disorder affecting the nervous system.", "It causes neurons in the brain to weaken and die, particularly those producing dopamine.", "PD impacts movement, mental health, sleep, pain, and other functions.", "Approximately 1 million people in India live with PD as of 2025.", "Risk increases with age; symptoms often start around 50-70 years old.", "Men are more likely to develop PD than women.", "PD affects both motor (tremor, rigidity) and non-motor symptoms.", "Approximately 20,000 new PD diagnoses occur annually in India.", "PD prevalence rates in India range from 15 to 43 per 100,000 people.", "PD is a neurodegenerative disease targeting movement-control brain areas.", "There are over 40 symptoms associated with PD.", "Main symptoms include tremor, slowness of movement, and muscle rigidity.", "Dopamine-producing brain cells die or malfunction in PD.", "Subtle symptoms can appear 10-20 years before formal diagnosis.", "Diagnosis relies on symptoms and medication response, not a single test.", "Regular exercise can help manage PD symptoms effectively.", "Early onset Parkinson's cases are rising in India.", "Machine learning (ML) can enhance PD detection using voice data.", "ML models achieve up to 98% accuracy in PD voice analysis.", "Voice features like pitch and tremor are key ML inputs for PD diagnosis.", "Speech variations are distinct in PD patients, aiding ML classification.", "ML enables non-invasive, early PD detection via simple voice recordings.", "Interpretable ML models use acoustic features for reliable PD prediction.", "Datasets with 195+ voice samples support ML training for PD.", "Multi-layer perceptrons (MLP) with PCA yield 97%+ precision in voice-based PD detection.", "ML analyzes voice at various frequencies to classify PD vs. healthy.", "AI techniques on speech signals identify research gaps for better PD treatment.", "Voice + ML approaches show high F1-scores (96%+) for PD prognosis." ];
+
+            function shuffle(array) { const shuffled = [...array]; let currentIndex = shuffled.length, randomIndex; while (currentIndex != 0) { randomIndex = Math.floor(Math.random() * currentIndex); currentIndex--;[shuffled[currentIndex], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[currentIndex]]; } return shuffled; }
+            const shuffledFacts = shuffle(facts);
+            let currentFactIndex = 0;
+            let factInterval;
+            function showNextFact() { const textEl = document.getElementById('factText'); const currentFactEl = document.getElementById('currentFact'); textEl.textContent = shuffledFacts[currentFactIndex]; currentFactEl.classList.add('opacity-0'); setTimeout(() => { currentFactEl.classList.remove('opacity-0'); }, 200); currentFactIndex = (currentFactIndex + 1) % shuffledFacts.length; }
+            function startFactAnimation() { showNextFact(); factInterval = setInterval(showNextFact, 4000); }
+            function stopFactAnimation() { if (factInterval) { clearInterval(factInterval); factInterval = null; } currentFactIndex = 0; document.getElementById('currentFact').classList.remove('opacity-0'); }
+            document.getElementById('factsContainer').addEventListener('click', () => { showNextFact(); if (factInterval) clearInterval(factInterval); factInterval = setInterval(showNextFact, 4000); });
+
+            // =========================================================================
+            // CORE ELEMENTS & STATE
+            // =========================================================================
+            const themeToggle = document.getElementById('theme-toggle'); const tabButtons = document.querySelectorAll('.tab-button'); const tabContents = document.querySelectorAll('.tab-content'); const progressContainer = document.getElementById('progressContainer'); const resultsContainer = document.getElementById('resultsContainer'); const tabsGrid = document.getElementById('tabsGrid'); const howToUseSection = document.getElementById('howToUseSection'); const progressBar = document.getElementById('progressBar'); const startBtn = document.getElementById('startRecord'); const stopBtn = document.getElementById('stopRecord'); const recordIndicator = document.getElementById('recordingIndicator'); const recordedAudio = document.getElementById('recordedAudio'); const errorBox = document.getElementById('recordingError'); const errorMessage = document.getElementById('errorMessage'); const retryButton = document.getElementById('retryMicAccess'); const genderSelectionRecord = document.getElementById('genderSelectionRecord'); const analyzeRecordBtn = document.getElementById('analyzeRecord'); const uploadForm = document.getElementById('uploadForm'); const audioFileInput = document.getElementById('audioFile'); const fileNameDisplay = document.getElementById('fileName'); const defaultSelect = document.getElementById('defaultAudio'); const defaultPlayer = document.getElementById('defaultPlayer'); const analyzeDefaultBtn = document.getElementById('analyzeDefault');
+            let mediaRecorder; let recordedChunks = []; let micStream; let recordingTimerInterval; let gaugeChart; let activeTab = 'record';
+
+            // =========================================================================
+            // UI INITIALIZATION & HELPERS
+            // =========================================================================
+            function initGauge() { const ctx = document.getElementById('riskGauge').getContext('2d'); if (window.gaugeChart instanceof Chart) { window.gaugeChart.destroy(); } window.gaugeChart = new Chart(ctx, { type: 'doughnut', data: { datasets: [{ data: [50, 50], backgroundColor: ['#10B981', '#EF4444'], borderWidth: 0 }] }, options: { responsive: true, maintainAspectRatio: false, cutout: '60%', plugins: { legend: { display: false }, tooltip: { enabled: false } } } }); }
+            initGauge();
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches; const savedTheme = localStorage.getItem('theme'); if ((savedTheme === 'dark') || (!savedTheme && prefersDark)) { document.documentElement.classList.add('dark'); themeToggle.checked = true; }
+            themeToggle.addEventListener('change', (e) => { document.documentElement.classList.toggle('dark', e.target.checked); localStorage.setItem('theme', e.target.checked ? 'dark' : 'light'); });
+            function switchTab(tabId) { tabContents.forEach(tab => tab.classList.add('hidden')); const targetTab = document.getElementById(`${tabId}-tab`); if (targetTab) { targetTab.classList.remove('hidden'); activeTab = tabId; } }
+            tabButtons.forEach(button => { button.addEventListener('click', () => switchTab(button.dataset.tab)); });
+            switchTab('record');
+
+            // =========================================================================
+            // RECORDING LOGIC
+            // =========================================================================
+            function showRecordingError(message, showRetry = true) { errorMessage.textContent = message; errorBox.classList.remove('hidden'); retryButton.style.display = showRetry ? 'block' : 'none'; }
+            function resetRecordingUI() { startBtn.classList.remove('hidden'); stopBtn.classList.add('hidden'); stopBtn.disabled = true; recordIndicator.classList.add('hidden'); errorBox.classList.add('hidden'); recordedAudio.src = ''; recordedAudio.classList.add('hidden'); genderSelectionRecord.classList.add('hidden'); if (recordingTimerInterval) { clearInterval(recordingTimerInterval); } }
+            async function startRecording() {
+                resetRecordingUI();
+                if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { showRecordingError(currentTranslation.micBlocked, false); return; }
+                try {
+                    micStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } });
+                    const mimeType = MediaRecorder.isTypeSupported('audio/webm;codecs=opus') ? 'audio/webm;codecs=opus' : 'audio/webm';
+                    mediaRecorder = new MediaRecorder(micStream, { mimeType });
+                    recordedChunks = [];
+                    mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) recordedChunks.push(e.data); };
+                    mediaRecorder.onstop = () => { if (micStream) micStream.getTracks().forEach(track => track.stop()); if (recordedChunks.length === 0) { showRecordingError(currentTranslation.noAudioData); return; } const audioBlob = new Blob(recordedChunks, { type: mimeType }); recordedAudio.src = URL.createObjectURL(audioBlob); recordedAudio.classList.remove('hidden'); genderSelectionRecord.classList.remove('hidden'); };
+                    mediaRecorder.start();
+                    startBtn.classList.add('hidden'); stopBtn.classList.remove('hidden'); stopBtn.disabled = false; recordIndicator.classList.remove('hidden');
+                    let remaining = 10;
+                    const timerEl = document.getElementById('recordingTimer');
+                    const getTimerText = currentTranslation.secondsRemaining;
+                    timerEl.textContent = getTimerText(remaining);
+                    recordingTimerInterval = setInterval(() => { remaining--; timerEl.textContent = getTimerText(remaining); if (remaining <= 0) stopRecording(); }, 1000);
+                } catch (err) {
+                    const messageMap = { 'NotAllowedError': 'micDenied', 'PermissionDeniedError': 'micDenied', 'NotFoundError': 'micNotFound', 'NotReadableError': 'micInUse', 'SecurityError': 'micBlocked' };
+                    const errorKey = messageMap[err.name];
+                    const errorMessageText = errorKey ? currentTranslation[errorKey] : currentTranslation.micGenericError(err.message);
+                    showRecordingError(errorMessageText);
+                }
+            }
+            function stopRecording() { if (mediaRecorder && mediaRecorder.state === 'recording') mediaRecorder.stop(); recordIndicator.classList.add('hidden'); if (recordingTimerInterval) clearInterval(recordingTimerInterval); }
+            startBtn.addEventListener('click', startRecording); stopBtn.addEventListener('click', stopRecording); retryButton.addEventListener('click', startRecording);
+            document.getElementById('quickRecord').addEventListener('click', () => { switchTab('record'); setTimeout(startRecording, 100); });
+            analyzeRecordBtn.addEventListener('click', () => { const selectedGender = document.querySelector('input[name="genderRecord"]:checked'); if (!selectedGender) { alert(currentTranslation.alertSelectGender); return; } if (recordedChunks.length === 0) { alert(currentTranslation.alertNoRecording); return; } const mimeType = mediaRecorder.mimeType || 'audio/webm'; const audioBlob = new Blob(recordedChunks, { type: mimeType }); analyzeAudio(audioBlob, selectedGender.value); });
+
+            // =========================================================================
+            // UPLOAD & SAMPLES LOGIC
+            // =========================================================================
+            fileNameDisplay.dataset.isDefault = 'true';
+            audioFileInput.addEventListener('change', () => { if (audioFileInput.files.length > 0) { fileNameDisplay.textContent = audioFileInput.files[0].name; fileNameDisplay.dataset.isDefault = 'false'; } else { fileNameDisplay.textContent = currentTranslation.fileTypes; fileNameDisplay.dataset.isDefault = 'true'; } });
+            uploadForm.addEventListener('submit', (e) => { e.preventDefault(); const file = audioFileInput.files[0]; if (!file) { alert(currentTranslation.alertSelectFile); return; } const selectedGender = document.querySelector('input[name="gender"]:checked'); if (!selectedGender) { alert(currentTranslation.alertSelectGender); return; } analyzeAudio(file, selectedGender.value); });
+            if (defaultSelect.options.length > 0) { defaultPlayer.src = `/audio/${defaultSelect.value}`; }
+            defaultSelect.addEventListener('change', () => { if (defaultSelect.value) defaultPlayer.src = `/audio/${defaultSelect.value}`; });
+            analyzeDefaultBtn.addEventListener('click', async () => { const selectedGender = document.querySelector('input[name="genderSample"]:checked'); if (!selectedGender) { alert(currentTranslation.alertSelectGender); return; } if (!defaultPlayer.src || defaultPlayer.src.endsWith('#')) { alert(currentTranslation.alertSelectSample); return; } try { const response = await fetch(defaultPlayer.src); if (!response.ok) throw new Error('Sample file could not be loaded.'); const audioBlob = await response.blob(); analyzeAudio(audioBlob, selectedGender.value); } catch (err) { alert(currentTranslation.alertSampleLoadError(err.message)); } });
+
+            // =========================================================================
+            // ANALYSIS & RESULTS LOGIC
+            // =========================================================================
+            document.getElementById('analyzeAgain').addEventListener('click', () => { resultsContainer.classList.add('hidden'); progressContainer.classList.add('hidden'); tabsGrid.classList.remove('hidden'); howToUseSection.classList.remove('hidden'); stopFactAnimation(); resetRecordingUI(); audioFileInput.value = ''; fileNameDisplay.textContent = currentTranslation.fileTypes; fileNameDisplay.dataset.isDefault = 'true'; if (uploadForm) uploadForm.reset(); document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false); if (window.gaugeChart) { window.gaugeChart.data.datasets[0].data = [50, 50]; window.gaugeChart.update(); } switchTab('record'); });
+            async function analyzeAudio(audioSource, gender) {
+                tabsGrid.classList.add('hidden'); howToUseSection.classList.add('hidden'); tabContents.forEach(tab => tab.classList.add('hidden')); progressContainer.classList.remove('hidden'); resultsContainer.classList.add('hidden'); startFactAnimation(); progressBar.style.width = '0%';
+                const formData = new FormData(); formData.append('audio', audioSource); formData.append('gender', gender);
+                try {
+                    progressBar.style.width = '30%'; const response = await fetch('/predict', { method: 'POST', body: formData }); progressBar.style.width = '70%';
+                    if (!response.ok) { const errorData = await response.json().catch(() => ({ error: 'An unknown server error occurred.' })); throw new Error(errorData.error || `Server responded with status: ${response.status}`); }
+                    const data = await response.json(); progressBar.style.width = '100%';
+                    setTimeout(() => {
+                        const langTrans = currentTranslation;
+                        document.getElementById('predictedLabel').textContent = data.prediction_label; document.getElementById('riskScore').textContent = `${langTrans.riskScoreLabel}: ${data.risk_score.toFixed(1)}%`; document.getElementById('resultAgreement').textContent = data.details.agreement; document.getElementById('resultBasis').textContent = data.details.basis; document.getElementById('resultConfidence').textContent = langTrans.confidenceDesc(data.details.confidence);
+                        const riskValue = data.risk_score; if (window.gaugeChart) { window.gaugeChart.data.datasets[0].data = [100 - riskValue, riskValue]; window.gaugeChart.update(); }
+                        stopFactAnimation(); progressContainer.classList.add('hidden'); resultsContainer.classList.remove('hidden');
+                    }, 500);
+                } catch (err) {
+                    console.error('Analysis error:', err); alert(`Analysis failed: ${err.message}`);
+                    stopFactAnimation(); progressContainer.classList.add('hidden'); tabsGrid.classList.remove('hidden'); howToUseSection.classList.remove('hidden'); switchTab(activeTab);
+                }
+            }
+
+            // Final initialization
+            updateOnlineStatus();
+            initLanguage();
+            window.addEventListener('online', () => { updateOnlineStatus(); translationAlertShown = false; setLanguage(currentLang); });
+            window.addEventListener('offline', () => { updateOnlineStatus(); setLanguage(currentLang); });
+            langSwitcher.addEventListener('change', (e) => setLanguage(e.target.value));
+        });
+    </script>
+</body>
+</html>

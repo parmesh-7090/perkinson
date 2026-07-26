@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: voicepd-detector
+    env: python
+    plan: free
+    buildCommand: |
+      pip install --upgrade pip
+      pip install -r requirements.txt
+      mkdir -p bin
+      curl -L https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz -o /tmp/ffmpeg.tar.xz
+      mkdir -p /tmp/ffmpeg
+      tar -xf /tmp/ffmpeg.tar.xz -C /tmp/ffmpeg --strip-components=1
+      cp /tmp/ffmpeg/ffmpeg ./bin/ffmpeg
+      cp /tmp/ffmpeg/ffprobe ./bin/ffprobe
+      chmod +x ./bin/ffmpeg ./bin/ffprobe
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --log-level info
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.13
+
